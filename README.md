@@ -1,0 +1,2 @@
+# Wydad Store
+Extract the ZIP and open index.html in your browser. All ten product photos are supplied local JPEGs in assets/images. No image CDN or external dependencies. Edit names/prices/image paths in js/app.js and colors in css/style.css. Cart, wishlist, theme and language preferences use localStorage (file URL persistence varies by browser). Checkout is a demo. The supplied original website archive was empty, so this is a rebuilt prototype; translations are partial and prices are illustrative. No scarf photos were supplied, so no scarf listings were invented.
